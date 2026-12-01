@@ -16,7 +16,7 @@ const program = new Command();
 program
   .name("konvoy")
   .description("Konvoy CLI")
-  .version("1.0.0");
+  .version("2.0.5");
 
 program
   .command("login")

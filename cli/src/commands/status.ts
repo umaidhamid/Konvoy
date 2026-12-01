@@ -12,7 +12,7 @@ export async function statusCommand() {
     return;
   }
 
-  console.log(chalk.gray(`Domain: ${domain}`));
+  // console.log(chalk.gray(`Domain: ${domain}`));
 
   try {
     const user = await whoAmI();

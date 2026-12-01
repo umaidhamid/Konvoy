@@ -69,7 +69,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { name: "Secrets", href: "/dashboard/secrets", icon: KeyRound },
       { name: "Diff Share", href: "/dashboard/diff-share", icon: GitCompare },
       { name: "Env Drift", href: "/dashboard/env-drift", icon: Scale },
-      { name: "AWS Push", href: "/dashboard/aws-push", icon: Cloud },
+      // { name: "AWS Push", href: "/dashboard/aws-push", icon: Cloud },
       // { name: "Sessions", href: "/dashboard/security", icon: Monitor },
     ],
   },
